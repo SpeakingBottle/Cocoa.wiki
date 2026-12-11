@@ -1,5 +1,3 @@
-# Project Overview
-
 Cocoa is a project template for AI-assisted development. It is not tied to any technology stack and contains no business code. Instead, it solidifies the conventions, document structure, version workflow, and quality gates needed for people and AI agents to develop a project together over time.
 
 ## Positioning
