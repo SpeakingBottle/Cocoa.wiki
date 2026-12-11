@@ -1,5 +1,3 @@
-# Cocoa
-
 **AI 时代的项目模板**：内置通用 AI 协作工作流、文档体系、版本迭代与质量门禁。
 
 **Project template for the AI era**: a general AI-collaboration workflow, documentation system, version iteration, and quality gates built in.
