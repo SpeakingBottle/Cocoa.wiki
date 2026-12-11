@@ -1,5 +1,3 @@
-# Operation Guide
-
 This guide covers the full flow from creating a project with Cocoa through requirements, design, implementation, release, and archiving.
 
 ## 0. Prerequisites
