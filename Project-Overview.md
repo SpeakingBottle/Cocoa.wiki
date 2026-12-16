@@ -27,10 +27,12 @@ Cocoa is a project template for AI-assisted development. It is not tied to any t
 
 ## Design principles
 
-- **Documents are the source of truth**: business semantics live in `doc/system-design/`; code and documents stay in sync.
-- **Living documents describe only the current state**: no "added in this version" annotations; evolution belongs in `CHANGELOG.md` and `doc/history-version/`.
+- **Documents are the source of truth**: the final business semantics live in `doc/system-design/`. Confirmed deviations found during development are recorded in the implementation guide first, merged at version closeout, and code and documents must agree before release.
+- **Living documents describe only the current state**: no "added in this version" annotations; evolution belongs in `CHANGELOG.md` and `doc/history-version/`. Finished living documents are synchronized to their final state at version closeout.
 - **Define once, reference everywhere**: the version number has a single source.
-- **Stage gates**: requirements, design, implementation, verification, release, and archiving proceed stage by stage, each confirmed before the next.
+- **Stage gates**: requirements, design, implementation, verification, documentation closeout, release, and archiving proceed stage by stage, each confirmed before the next.
+- **Verify by blast radius, document once at closeout**: during development run only affected tests and keep a regression assertion that goes from red to green for every bug fix; record decisions and evidence briefly in the implementation guide. After the code freeze, run the full regression once, then synchronize every living document to the final state in one pass and finalize `CHANGELOG.md` instead of backfilling mid-implementation.
+- **One unreleased version at a time**: do not start the next version's design, branch, version-number change, or implementation until the current version is fully released (tag pushed, GitHub Release created, merged into the default branch) and archived.
 - **Automate recurring checks**: repeated issues become hooks or CI checks instead of long-lived review notes.
 - **Do not implement ahead of the plan**: follow the version implementation guide task by task; planned work is not a bug.
 
